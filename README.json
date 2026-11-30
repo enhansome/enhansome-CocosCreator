@@ -417,10 +417,10 @@
             "language": "TypeScript",
             "license": null,
             "last_commit": "2026-02-07T14:23:44Z",
-            "open_issues": 5,
+            "open_issues": 4,
             "owner": "isghost",
             "repo": "kaixinxiaoxiaole",
-            "stars": 815,
+            "stars": 816,
             "topics": [
               "cocos2d-x",
               "game-2d",
@@ -1706,7 +1706,7 @@
                 "open_issues": 15,
                 "owner": "potato47",
                 "repo": "ccc-devtools",
-                "stars": 1276,
+                "stars": 1277,
                 "topics": [
                   "cocos-creator"
                 ]
@@ -2030,7 +2030,7 @@
                 "language": "HTML",
                 "license": null,
                 "last_commit": "2020-12-26T15:07:54Z",
-                "open_issues": 1297,
+                "open_issues": 1298,
                 "owner": "cisen",
                 "repo": "blog",
                 "stars": 142,
@@ -2329,7 +2329,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:12:19.096Z",
+    "last_updated": "2026-11-30T21:41:05.877Z",
     "original_repository_info": {
       "archived": false,
       "description": "Cocos Creator 游戏资源合集",
@@ -2341,7 +2341,7 @@
       "open_issues": 6,
       "owner": "Leo501",
       "repo": "awesome-CocosCreator",
-      "stars": 3276,
+      "stars": 3275,
       "topics": []
     },
     "original_repository_sha": "ee000b1ea2c135b525fdf8d284c89042626f8d9e",
