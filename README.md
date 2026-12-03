@@ -38,12 +38,12 @@ Cocos Creator 资源合集
 
 ***
 
-* 开心消消乐 <https://github.com/isghost/kaixinxiaoxiaole> ⭐ 817 | 🐛 4 | 🌐 TypeScript | 📅 2026-02-07
+* 开心消消乐 <https://github.com/isghost/kaixinxiaoxiaole> ⭐ 815 | 🐛 4 | 🌐 TypeScript | 📅 2026-02-07
 * 橡皮怪勇闯地下室 <https://github.com/shenghy/Cocos_Basement> ⭐ 326 | 🐛 1 | 🌐 JavaScript | 📅 2016-10-17
 * 六边形消除 <https://github.com/WuBuzi/LBXGame> ⭐ 270 | 🐛 3 | 🌐 JavaScript | 📅 2016-10-09
 * 七彩蹦蹦 <https://github.com/shichaohui/ColorUp> ⭐ 158 | 🐛 0 | 🌐 JavaScript | 📅 2021-03-16
 * 物理弹球 <https://github.com/andynicoo/Physical-Pinball> ⭐ 155 | 🐛 2 | 🌐 JavaScript | 📅 2019-10-15
-* 斗兽棋 <https://github.com/matchvs/AnimalChecker> ⭐ 102 | 🐛 2 | 🌐 JavaScript | 📅 2019-03-22
+* 斗兽棋 <https://github.com/matchvs/AnimalChecker> ⭐ 101 | 🐛 2 | 🌐 JavaScript | 📅 2019-03-22
 * 俄罗斯方块 <https://github.com/KuoKuo666/CocosCreator-Tetris.git> ⭐ 77 | 🐛 1 | 🌐 TypeScript | 📅 2020-04-14
 * HorseRace <https://github.com/SmileChen518/HorseRace> ⭐ 43 | 🐛 0 | 🌐 TypeScript | 📅 2023-06-27
 * 投石对战微信小游戏 <https://github.com/jay602/stone_war> ⭐ 37 | 🐛 1 | 🌐 JavaScript | 📅 2018-11-12
@@ -69,7 +69,7 @@ Cocos Creator 资源合集
 #### 半成品
 
 * moba demo 多人pvp <https://github.com/mankiw/xiaoxiao> ⭐ 232 | 🐛 2 | 🌐 JavaScript | 📅 2016-10-21
-* 打砖块 <https://github.com/potato47/brick-breaker-master> ⭐ 77 | 🐛 0 | 🌐 JavaScript | 📅 2017-06-13
+* 打砖块 <https://github.com/potato47/brick-breaker-master> ⭐ 76 | 🐛 0 | 🌐 JavaScript | 📅 2017-06-13
 * 躲猫猫 - (cocos creator + pomelo) <https://github.com/wohow/peekaboo-master> ⭐ 69 | 🐛 1 | 🌐 JavaScript | 📅 2017-03-24
 * 汉字临摹 <https://github.com/Amterasu/writerDemo> ⭐ 63 | 🐛 0 | 🌐 JavaScript | 📅 2021-02-03
 * tankwar <https://github.com/m249212419/tankwar> ⭐ 54 | 🐛 0 | 🌐 JavaScript | 📅 2016-12-16
@@ -90,10 +90,10 @@ Cocos Creator 资源合集
 * <https://github.com/ligun123/chess> ⭐ 474 | 🐛 53 | 🌐 JavaScript | 📅 2020-10-01 <https://github.com/ligun123/chess> ⭐ 474 | 🐛 53 | 🌐 JavaScript | 📅 2020-10-01
 * 基于Cocos2d-X 3.17 跨平台单机麻将，商业级麻将算法、AI算法 <https://github.com/xiyoufang/mahjong> ⭐ 444 | 🐛 2 | 🌐 C++ | 📅 2018-07-08
 * 学习 pomelo 和 Cocos Creator 过程中收集的教程、麻将、斗地主棋牌项目 <https://github.com/tumobi/pomelo-cocos-creator-awesome> ⭐ 399 | 🐛 0 | 📅 2018-11-15
-* 捕鱼达人 <https://github.com/fylz1125/CCFish> ⭐ 290 | 🐛 2 | 🌐 TypeScript | 📅 2022-04-25
+* 捕鱼达人 <https://github.com/fylz1125/CCFish> ⭐ 291 | 🐛 2 | 🌐 TypeScript | 📅 2022-04-25
 * poker-game-demo <https://github.com/zifeiy/poker-game-demo> ⭐ 251 | 🐛 2 | 🌐 JavaScript | 📅 2017-09-19
 * 帧同步打造3D台球 <https://github.com/EricDDK/billiards_cocos2d> ⭐ 161 | 🐛 2 | 🌐 C++ | 📅 2019-05-22
-* 棋牌类游戏框架，参考网狐 <https://github.com/shihuaping/gamex> ⭐ 157 | 🐛 4 | 🌐 JavaScript | 📅 2020-01-08
+* 棋牌类游戏框架，参考网狐 <https://github.com/shihuaping/gamex> ⭐ 156 | 🐛 4 | 🌐 JavaScript | 📅 2020-01-08
 * 德州扑克 <https://github.com/tiancityycf/cocos> ⭐ 132 | 🐛 2 | 🌐 JavaScript | 📅 2019-02-18
 * 斗地主 <https://github.com/haoyuan336/doudizhu_os> ⭐ 92 | 🐛 4 | 🌐 JavaScript | 📅 2018-02-02
 * 幼麟棋牌-四川麻将v1.0 <https://github.com/babykylin/babykylin_scmj> ⭐ 87 | 🐛 0 | 🌐 JavaScript | 📅 2023-05-30
@@ -133,8 +133,8 @@ Cocos Creator 资源合集
 
 ### 物理系统
 
-* <https://github.com/2youyou2/physics-example> ⭐ 416 | 🐛 1 | 🌐 JavaScript | 📅 2020-09-28
-* 打砖块 <https://github.com/potato47/brick-breaker-master> ⭐ 77 | 🐛 0 | 🌐 JavaScript | 📅 2017-06-13
+* <https://github.com/2youyou2/physics-example> ⭐ 415 | 🐛 1 | 🌐 JavaScript | 📅 2020-09-28
+* 打砖块 <https://github.com/potato47/brick-breaker-master> ⭐ 76 | 🐛 0 | 🌐 JavaScript | 📅 2017-06-13
 * Cocos Creator 2.0 Material example <https://github.com/fylz1125/heartfelt> ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2018-08-09
 * 常用物理知识 <https://blog.csdn.net/qiushisoftware/article/details/12139831>
 * Physical-Pinball 物理弹球 <https://github.com/andynicoo/>
@@ -260,7 +260,7 @@ Cocos Creator 资源合集
 ### 同步
 
 * TSRPC + Cocos 多人实时对战 Demo <https://github.com/k8w/tsrpc-examples/tree/main/examples/cocos-creator-multiplayer> ⭐ 303 | 🐛 4 | 🌐 JavaScript | 📅 2023-02-23
-* 帧同步和状态同步 <https://github.com/cisen/blog/issues/304> ⭐ 142 | 🐛 1,298 | 🌐 HTML | 📅 2020-12-26
+* 帧同步和状态同步 <https://github.com/cisen/blog/issues/304> ⭐ 142 | 🐛 1,299 | 🌐 HTML | 📅 2020-12-26
 * 乐观帧同步网页示例，支持断线重连 <https://github.com/fylz1125/LockstepDemo> ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2018-09-22
 * RPC 框架 <https://tsrpc.cn/docs/introduction.html>
 * 手游后台PVP系统网络同步方案总结 <https://cloud.tencent.com/developer/article/1097767>
@@ -273,7 +273,7 @@ Cocos Creator 资源合集
 
 ### AI行为树
 
-* <https://github.com/behavior3/behavior3editor> ⭐ 705 | 🐛 32 | 🌐 JavaScript | 📅 2022-12-06
+* <https://github.com/behavior3/behavior3editor> ⭐ 704 | 🐛 32 | 🌐 JavaScript | 📅 2022-12-06
 
 ### 支持gif
 
@@ -313,4 +313,4 @@ Cocos Creator 资源合集
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
